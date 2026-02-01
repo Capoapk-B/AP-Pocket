@@ -1,0 +1,54 @@
+📘 NOTICE D’UTILISATION — AP-Pocket
+
+1 Présentation
+
+AP-Pocket est un outil local expérimental développé en Batch et PowerShell, intégrant :
+
+ un module de chiffrement/déchiffrement AES
+ un module de compression/décompression
+ un coffre numérique / chatbot local chiffré
+ une interface graphique WinForms
+
+L’outil fonctionne entièrement hors ligne
+
+ 2 Prérequis
+
+ Windows 10 / 11
+ PowerShell activé (version par défaut de Windows)
+ Autorisation d’exécution des scripts PowerShell locaux
+
+ 3 Utilisation générale
+
+ 1 Lancer le fichier `AP-Pocketbat`
+ 2 Sélectionner une fonctionnalité via l’interface graphique
+ 3 Suivre les instructions affichées à l’écran
+
+⚠️ Les fichiers traités doivent être placés dans les dossiers générés automatiquement par AP-Pocket
+
+ 4 Chiffrement / Déchiffrement
+
+ Le chiffrement utilise AES-256
+ Une clé est générée ou demandée selon l’opération
+ La clé est indispensable pour le déchiffrement
+  👉 En cas de perte de la clé, les données sont irrécupérables
+
+ 5 Compression
+
+ Compression de fichiers texte
+ Algorithme expérimental (pré-traitement + GZip)
+ Gains variables selon le contenu du fichier
+
+ 6 Coffre numérique / Chatbot
+
+ Les données sont stockées chiffrées sur disque
+ Déchiffrement effectué uniquement en mémoire lors de l’usage
+ Le chatbot apprend localement (questions/réponses)
+ Aucune donnée n’est envoyée sur Internet
+
+ 7 Bonnes pratiques
+
+ Sauvegarder vos fichiers importants avant toute manipulation
+ Ne pas modifier le script sans comprendre son fonctionnement
+ Ne pas utiliser AP-Pocket pour des données critiques ou sensibles
+
+

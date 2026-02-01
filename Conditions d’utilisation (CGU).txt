@@ -1,0 +1,73 @@
+📜 CONDITIONS GÉNÉRALES D’UTILISATION (CGU)
+
+ 1 Objet
+
+Les présentes CGU encadrent l’utilisation du logiciel AP-Pocket
+
+L’utilisation du logiciel implique l’acceptation pleine et entière des présentes conditions
+
+
+ 2 Nature du logiciel
+
+AP-Pocket est un outil expérimental et éducatif
+
+Il ne constitue ni un produit de sécurité certifié,
+ni une solution professionnelle de protection des données
+
+ 3 Responsabilité
+
+ Le logiciel est fourni « tel quel »
+ Aucune garantie n’est donnée concernant :
+
+   la sécurité absolue
+   l’intégrité des données
+   la compatibilité avec tous les usages
+
+L’auteur ne pourra être tenu responsable :
+
+ de pertes de données
+ de dommages directs ou indirects
+ d’un usage inapproprié ou illégal
+
+ 4 Sécurité et chiffrement
+
+ Le chiffrement utilisé repose sur des standards reconnus
+ Aucune promesse d’inviolabilité n’est faite
+ La gestion et la conservation des clés relèvent de l’utilisateur
+
+ 5 Données et confidentialité
+
+ AP-Pocket fonctionne localement
+ Aucune collecte, transmission ou analyse distante n’est effectuée
+ L’utilisateur est seul responsable des données stockées
+
+ 6 Usage interdit
+
+Il est strictement interdit d’utiliser AP-Pocket pour :
+
+ des activités illégales
+ la dissimulation d’actes frauduleux
+ le contournement de lois ou de systèmes de sécurité
+ toute utilisation contraire aux lois en vigueur
+
+ 7 Modification du logiciel
+
+ L’utilisateur est libre de modifier le code
+ Toute modification engage exclusivement sa responsabilité
+ L’auteur décline toute responsabilité en cas d’altération du script
+
+ 8 Propriété intellectuelle
+
+AP-Pocket est protégé par le droit d’auteur
+La licence associée définit les conditions de redistribution et d’utilisation
+
+ 9 Acceptation
+
+En utilisant AP-Pocket, l’utilisateur reconnaît :
+
+ avoir pris connaissance des présentes CGU
+ en accepter les termes sans réserve
+
+© 2026 — CAPOAPK
+AP-Pocket
+
